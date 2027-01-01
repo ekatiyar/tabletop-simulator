@@ -2,12 +2,15 @@
 
 [Play on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3868074312)
 
-Track treasure, Souls and Wounds directly on the player mats. The tracker counts treasure for Clerics, Fighters, Mages, Thieves and Aliens. Put face-up Heroes in your scoring area for Wounds and face-down Heroes for Souls.
+[FastEddy1114’s Boss Monster Scripted Enhanced](https://steamcommunity.com/sharedfiles/filedetails/?id=2806115501) includes a scoreboard and manual counters. Enhanced Plus replaces the twelve counters with automatic scoring and adds treasure totals to each occupied mat.
 
-For card effects or house rules, left-click a treasure count to add one or right-click to subtract one. Type !treasure mage reset in chat to clear your Mage adjustment. Adjustments persist when you save.
+## Reading your mat
 
-Based on Boss Monster Scripted Enhanced by FastEddy1114
-https://steamcommunity.com/sharedfiles/filedetails/?id=2806115501
+- **Treasure.** The tracker reads your face-up Boss and the top Room in each slot if it’s face up. Turn a Room sideways to exclude it. A gold total means you’re the only player with the most treasure for that Hero class. Ties have no gold highlight.
+- **Wounds and Souls.** Put Heroes in the two scoring spaces below the Boss and last Room. Face-up Heroes count as Wounds and face-down Heroes count as Souls. An ordinary Hero counts for one and an Epic Hero counts for two. The scoreboard updates with the mat.
+- **Card effects and house rules.** Left-click a displayed treasure total to add one or right-click to subtract one. In chat, use `!treasure mage +1` to add a bonus even if the Mage total is hidden. Use `!treasure mage reset` to clear it. Adjustments persist across saves.
+
+## Credits
 
 Thanks to Eldewin for the scripting foundation, meniscus-, MiniLink and Jenna Juffuffles for the source mods, and Lily for the Kraken table. Boss Monster is a game by Brotherwise Games.
 
