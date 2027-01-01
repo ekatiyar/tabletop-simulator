@@ -5,7 +5,7 @@ Two scripted tables for players who like trading resources and building dungeons
 | Table | What changes | Play or build |
 | --- | --- | --- |
 | <img src="capitalist-catan/workshop-thumbnail.png" width="200" alt="Catan Exchange and Ledger"> | **Capitalist Catan** adds a commodity market. Trade resources now, negotiate future deliveries and settle contracts through the ledger. | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849416680) · [Source and tests](capitalist-catan/) |
-| <img src="bossmonster/workshop-preview.jpg" width="200" alt="Boss Monster table"> | **Boss Monster — Treasure Tracker** counts treasure on six player mats and tracks Souls and Wounds from Hero cards. | [Build the save](bossmonster/) |
+| <img src="bossmonster/workshop-preview.jpg" width="200" alt="Boss Monster table"> | **Boss Monster — Treasure Tracker** counts treasure on six player mats and tracks Souls and Wounds from Hero cards. | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3868074312) · [Build the save](bossmonster/) |
 
 ## Build from a Workshop item
 

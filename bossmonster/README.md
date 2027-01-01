@@ -1,5 +1,7 @@
 # Boss Monster Scripted Enhanced - Treasure Tracker
 
+[Play on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3868074312)
+
 Track treasure, Souls and Wounds directly on the player mats. The tracker counts treasure for Clerics, Fighters, Mages, Thieves and Aliens. Put face-up Heroes in your scoring area for Wounds and face-down Heroes for Souls.
 
 For card effects or house rules, left-click a treasure count to add one or right-click to subtract one. Type !treasure mage reset in chat to clear your Mage adjustment. Adjustments persist when you save.
