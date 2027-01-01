@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+backups/
+*.json
+!bossmonster/labels-*.json
+*.exe
+*.dll
+*.log
