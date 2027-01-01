@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 
 
-TITLE = "Boss Monster Scripted Enhanced - Treasure Tracker"
+TITLE = "Boss Monster Scripted Enhanced Plus"
 TTS_HOME = Path(os.environ.get("TTS_HOME", Path.home() / "Documents/My Games/Tabletop Simulator"))
 SOURCE = TTS_HOME / "Mods/Workshop/2806115501.json"
 ROOT = Path(__file__).resolve().parent

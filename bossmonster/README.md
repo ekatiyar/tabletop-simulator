@@ -1,4 +1,4 @@
-# Boss Monster Scripted Enhanced - Treasure Tracker
+# Boss Monster Scripted Enhanced Plus
 
 [Play on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3868074312)
 
@@ -16,7 +16,7 @@ Thanks to Eldewin for the scripting foundation, meniscus-, MiniLink and Jenna Ju
 Subscribe to the original Workshop item and load it once to cache the JSON. Run the patcher from this directory with Python 3. Choose a new output path each time.
 
 ```sh
-python3 patch_save.py --source "/path/to/Mods/Workshop/2806115501.json" --output "Treasure Tracker.json"
+python3 patch_save.py --source "/path/to/Mods/Workshop/2806115501.json" --output "Boss Monster Scripted Enhanced Plus.json"
 ```
 
 Copy the generated JSON into Tabletop Simulator's Saves folder and load it through Games → Save & Load. The patcher reads the three label files and embeds `treasure.lua` in the Global script.
